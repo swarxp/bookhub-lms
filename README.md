@@ -164,7 +164,7 @@ This project is open source and available under the MIT License.
 
 ## 👤 Author
 
-Your Name - [GitHub Profile](https://github.com/YOUR_USERNAME)
+Swaroop Warade- [GitHub Profile](https://github.com/swarxp)
 
 ## 🙏 Acknowledgments
 
